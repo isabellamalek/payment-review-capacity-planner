@@ -1,0 +1,15 @@
+scenario,demand_multiplier,simulated_days,avg_daily_alerts,avg_high_risk_sla_pct,high_risk_sla_ci95_halfwidth_pp,avg_standard_sla_pct,avg_daily_p95_queue_min,avg_closing_backlog,avg_daily_labor_cost_usd
+2 reviewers / FIFO,1.0,200,186.7,10.2,0.8,28.5,386.7,85.4,1201.25
+3 reviewers / FIFO,1.0,200,186.7,22.6,1.1,53.6,150.6,42.8,1137.51
+3 reviewers / risk priority,1.0,200,186.7,93.0,1.0,35.5,184.2,48.5,1137.4
+Peak flex / risk priority,1.0,200,186.7,93.5,0.7,54.2,202.5,45.7,1087.28
+4 reviewers / risk priority,1.0,200,186.7,95.8,0.5,83.3,77.4,9.6,1146.92
+Expanded flex / risk priority,1.0,200,186.7,96.3,0.5,95.6,51.3,8.6,1107.27
+5 reviewers / risk priority,1.0,200,186.7,96.9,0.4,99.9,28.7,1.8,1368.98
+2 reviewers / FIFO,1.25,200,230.6,6.7,0.6,21.0,565.9,127.6,1523.32
+3 reviewers / FIFO,1.25,200,230.6,16.4,0.9,37.5,253.8,81.3,1435.06
+3 reviewers / risk priority,1.25,200,230.6,88.8,1.5,23.3,284.9,93.5,1435.01
+Peak flex / risk priority,1.25,200,230.6,91.8,0.9,28.9,374.9,92.9,1400.99
+4 reviewers / risk priority,1.25,200,230.6,94.9,0.6,43.6,153.9,46.1,1388.29
+Expanded flex / risk priority,1.25,200,230.6,95.6,0.4,62.4,145.8,41.9,1329.37
+5 reviewers / risk priority,1.25,200,230.6,96.3,0.4,86.4,74.7,9.9,1419.07
