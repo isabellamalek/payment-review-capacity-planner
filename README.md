@@ -19,6 +19,8 @@ The example uses two illustrative service-level targets: complete 95% of urgent 
 
 ## Results
 
+![Payment review staffing comparison — urgent and standard SLA attainment and daily labor costs](staffing-summary.png)
+
 At normal demand, the expanded flexible schedule (3, 3, 5, 5, 5, 4, 3, 3 reviewers by hour) balances service and cost.
 
 | Policy | Urgent SLA | Standard SLA | Mean daily p95 wait | Daily labor cost |
@@ -48,6 +50,7 @@ python3 -m unittest -v
 - [simulation.py](simulation.py): inputs, discrete-event queue, staffing assumptions, experiment and CSV export.
 - [test_simulation.py](test_simulation.py): six unit tests covering reproducibility, prioritization, no preemption, overtime and metrics.
 - [results.csv](results.csv): all 14 policy-and-demand combinations from the default seeded experiment.
+- [make_chart.py](make_chart.py): regenerate the visual summary from the results CSV.
 
 ## Next steps for a real pilot
 
