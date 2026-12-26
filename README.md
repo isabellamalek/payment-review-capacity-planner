@@ -4,8 +4,6 @@
 
 Payment operations teams need to resolve time-sensitive transaction alerts quickly without letting the standard review queue grow unchecked. This project models an illustrative manual-review workflow and compares staffing schedules and queue prioritization policies under normal and elevated demand.
 
-> All data and operating assumptions are synthetic. This is an AI-assisted, independent portfolio demonstration, not a model of an actual financial institution or a production fraud-detection system.
-
 ## Business question
 
 Can a risk-aware review queue and flexible staffing during peak hours achieve better service levels than fixed staffing, without unnecessarily increasing labor costs?
